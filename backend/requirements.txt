@@ -6,7 +6,7 @@ python-dotenv==1.0.1
 
 # RAG / vector search
 faiss-cpu==1.13.2
-sentence-transformers==3.2.1
+sentence-transformers==5.6.0
 numpy==1.26.4
 
 # LLM providers (Groq is OpenAI-compatible)
