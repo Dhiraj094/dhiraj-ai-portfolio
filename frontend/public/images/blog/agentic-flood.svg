@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#031022"/>
+      <stop offset="100%" stop-color="#06182a"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0.6" cy="0.55" r="0.55">
+      <stop offset="0%" stop-color="rgba(56,189,248,0.45)"/>
+      <stop offset="100%" stop-color="rgba(56,189,248,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#g)"/>
+
+  <!-- contour lines -->
+  <g stroke="rgba(56,189,248,0.18)" fill="none" stroke-width="1.5">
+    <path d="M0 600 Q 200 500 400 580 T 800 540 T 1200 580 T 1600 520"/>
+    <path d="M0 660 Q 220 560 420 640 T 820 600 T 1220 640 T 1600 580"/>
+    <path d="M0 720 Q 240 620 440 700 T 840 660 T 1240 700 T 1600 640"/>
+  </g>
+  <!-- flood blobs -->
+  <g>
+    <ellipse cx="900" cy="640" rx="220" ry="80" fill="rgba(217,70,239,0.25)"/>
+    <ellipse cx="900" cy="640" rx="140" ry="50" fill="rgba(245,158,11,0.4)"/>
+    <ellipse cx="900" cy="640" rx="80" ry="30" fill="rgba(239,68,68,0.55)"/>
+  </g>
+
+  <g font-family="system-ui" fill="rgba(255,255,255,0.95)">
+    <text x="80" y="150" font-size="40" font-weight="700">Agentic AI for Flood Resilience</text>
+    <text x="80" y="190" font-size="18" fill="rgba(255,255,255,0.6)">DEM · rainfall · land-use → site recommendations</text>
+  </g>
+</svg>

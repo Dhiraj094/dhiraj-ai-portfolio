@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0b0f24"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0.7" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="rgba(0,229,255,0.35)"/>
+      <stop offset="100%" stop-color="rgba(0,229,255,0)"/>
+    </radialGradient>
+    <radialGradient id="r2" cx="0.2" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="rgba(124,58,237,0.5)"/>
+      <stop offset="100%" stop-color="rgba(124,58,237,0)"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0 L0 0 0 48" fill="none" stroke="rgba(0,229,255,0.07)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#r)"/>
+  <rect width="1600" height="1000" fill="url(#r2)"/>
+  <g fill="rgba(255,255,255,0.85)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-weight="600">
+    <text x="80" y="520" font-size="72">project</text>
+    <text x="80" y="600" font-size="32" fill="rgba(255,255,255,0.55)">drop a 16:9 image at /public/images/projects/&lt;id&gt;.jpg</text>
+  </g>
+</svg>

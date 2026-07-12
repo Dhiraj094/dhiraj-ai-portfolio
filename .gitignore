@@ -1,0 +1,17 @@
+# Python
+backend/venv/
+backend/.venv/
+**/__pycache__/
+*.pyc
+
+# Env files (never commit secrets)
+.env
+.env.*
+!*.env.example
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# OS
+.DS_Store

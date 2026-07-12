@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f24"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <radialGradient id="r" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="rgba(217,70,239,0.35)"/>
+      <stop offset="100%" stop-color="rgba(217,70,239,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect width="1600" height="900" fill="url(#r)"/>
+  <text x="80" y="500" font-family="system-ui" font-size="72" font-weight="600" fill="rgba(255,255,255,0.85)">research</text>
+  <text x="80" y="560" font-family="system-ui" font-size="28" fill="rgba(255,255,255,0.55)">drop a 16:9 cover at /public/images/blog/&lt;id&gt;.jpg</text>
+</svg>

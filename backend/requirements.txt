@@ -1,0 +1,23 @@
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# RAG / vector search
+faiss-cpu==1.13.2
+sentence-transformers==3.2.1
+numpy==1.26.4
+
+# LLM providers (Groq is OpenAI-compatible)
+openai==1.54.0
+httpx==0.27.2
+
+# Data
+supabase==2.10.0
+pgvector==0.3.6
+
+# Misc
+markdown-it-py==3.0.0
+tenacity==9.0.0
+orjson==3.10.11

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="100%" stop-color="#0a1230"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="rgba(0,229,255,0.45)"/>
+      <stop offset="100%" stop-color="rgba(0,229,255,0)"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.2" cy="0.85" r="0.55">
+      <stop offset="0%" stop-color="rgba(124,58,237,0.55)"/>
+      <stop offset="100%" stop-color="rgba(124,58,237,0)"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0 L0 0 0 48" fill="none" stroke="rgba(0,229,255,0.07)"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect width="1600" height="1000" fill="url(#glow2)"/>
+
+  <!-- 2D floorplan (left) -->
+  <g transform="translate(160 230)" stroke="rgba(0,229,255,0.85)" stroke-width="3" fill="none">
+    <rect x="0" y="0" width="380" height="260" rx="6"/>
+    <line x1="0" y1="100" x2="200" y2="100"/>
+    <line x1="200" y1="0" x2="200" y2="260"/>
+    <line x1="200" y1="170" x2="380" y2="170"/>
+    <rect x="60" y="90" width="22" height="20" fill="rgba(0,229,255,0.25)"/>
+    <rect x="240" y="160" width="22" height="20" fill="rgba(0,229,255,0.25)"/>
+    <rect x="80" y="-3" width="40" height="6" fill="rgba(124,58,237,0.7)"/>
+    <rect x="270" y="-3" width="40" height="6" fill="rgba(124,58,237,0.7)"/>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(620 350)" stroke="rgba(255,255,255,0.55)" stroke-width="3" fill="none">
+    <line x1="0" y1="20" x2="180" y2="20" stroke-linecap="round"/>
+    <polyline points="160,4 180,20 160,36" stroke-linejoin="round"/>
+    <text x="0" y="-8" fill="rgba(255,255,255,0.65)" font-family="system-ui" font-size="20" stroke="none">YOLO · SAM · Detectron2</text>
+  </g>
+
+  <!-- 3D BIM (right) — isometric extruded blocks -->
+  <g transform="translate(900 220)" stroke="rgba(217,70,239,0.85)" stroke-width="3" fill="none">
+    <polygon points="0,180 220,60 460,180 240,300" fill="rgba(124,58,237,0.18)"/>
+    <polygon points="220,60 220,-60 460,60 460,180" fill="rgba(0,229,255,0.18)"/>
+    <polygon points="0,180 0,60 220,-60 220,60" fill="rgba(217,70,239,0.16)"/>
+    <line x1="120" y1="160" x2="120" y2="0" />
+    <line x1="340" y1="180" x2="340" y2="20" />
+    <line x1="240" y1="300" x2="240" y2="120" />
+  </g>
+
+  <!-- corner badge -->
+  <g transform="translate(1320 80)">
+    <rect width="200" height="42" rx="21" fill="rgba(0,229,255,0.12)" stroke="rgba(0,229,255,0.4)"/>
+    <text x="100" y="27" text-anchor="middle" font-family="system-ui" font-size="14" fill="#00E5FF">Computer Vision · 2025</text>
+  </g>
+</svg>

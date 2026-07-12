@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06061a"/>
+      <stop offset="100%" stop-color="#120a2a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="rgba(124,58,237,0.45)"/>
+      <stop offset="100%" stop-color="rgba(124,58,237,0)"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(0,229,255,0.8)"/>
+      <stop offset="100%" stop-color="rgba(217,70,239,0.8)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#halo)"/>
+
+  <!-- 5 stages -->
+  <g font-family="system-ui" fill="rgba(255,255,255,0.95)" font-size="18">
+    <g transform="translate(140 520)">
+      <rect width="200" height="120" rx="14" fill="rgba(0,229,255,0.12)" stroke="rgba(0,229,255,0.5)"/>
+      <text x="20" y="38">Idea</text>
+      <text x="20" y="68" font-size="13" fill="rgba(255,255,255,0.6)">user input</text>
+    </g>
+    <g transform="translate(420 520)">
+      <rect width="200" height="120" rx="14" fill="rgba(124,58,237,0.18)" stroke="rgba(124,58,237,0.55)"/>
+      <text x="20" y="38">PRD</text>
+      <text x="20" y="68" font-size="13" fill="rgba(255,255,255,0.6)">PM agent</text>
+    </g>
+    <g transform="translate(700 520)">
+      <rect width="200" height="120" rx="14" fill="rgba(217,70,239,0.18)" stroke="rgba(217,70,239,0.55)"/>
+      <text x="20" y="38">Architecture</text>
+      <text x="20" y="68" font-size="13" fill="rgba(255,255,255,0.6)">architect agent</text>
+    </g>
+    <g transform="translate(980 520)">
+      <rect width="200" height="120" rx="14" fill="rgba(245,158,11,0.18)" stroke="rgba(245,158,11,0.55)"/>
+      <text x="20" y="38">Code</text>
+      <text x="20" y="68" font-size="13" fill="rgba(255,255,255,0.6)">engineer agent</text>
+    </g>
+    <g transform="translate(1260 520)">
+      <rect width="200" height="120" rx="14" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+      <text x="20" y="38">Verify</text>
+      <text x="20" y="68" font-size="13" fill="rgba(255,255,255,0.6)">verifier agent</text>
+    </g>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="url(#line)" stroke-width="3" fill="none">
+    <line x1="340" y1="580" x2="420" y2="580"/>
+    <line x1="620" y1="580" x2="700" y2="580"/>
+    <line x1="900" y1="580" x2="980" y2="580"/>
+    <line x1="1180" y1="580" x2="1260" y2="580"/>
+    <!-- self-correct loop -->
+    <path d="M1360 640 q 20 80 -120 80 q -160 0 -640 0 q -160 0 -180 -80" stroke-dasharray="6 6" />
+  </g>
+
+  <g transform="translate(1320 80)">
+    <rect width="200" height="42" rx="21" fill="rgba(124,58,237,0.18)" stroke="rgba(124,58,237,0.55)"/>
+    <text x="100" y="27" text-anchor="middle" font-family="system-ui" font-size="14" fill="#c4b5fd">Agents · LangGraph · 2025</text>
+  </g>
+</svg>

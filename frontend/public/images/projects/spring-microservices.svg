@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#040a18"/>
+      <stop offset="100%" stop-color="#06241c"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.55" r="0.55">
+      <stop offset="0%" stop-color="rgba(16,185,129,0.45)"/>
+      <stop offset="100%" stop-color="rgba(16,185,129,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#halo)"/>
+
+  <!-- service nodes grid -->
+  <g transform="translate(220 360)" font-family="system-ui" font-size="13" fill="rgba(255,255,255,0.85)">
+    <g>
+      <rect width="180" height="80" rx="12" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+      <text x="16" y="32" font-weight="600">user-service</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">Spring · JPA · PG</text>
+    </g>
+    <g transform="translate(220 0)">
+      <rect width="180" height="80" rx="12" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+      <text x="16" y="32" font-weight="600">billing-service</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">Spring · Hibernate</text>
+    </g>
+    <g transform="translate(440 0)">
+      <rect width="180" height="80" rx="12" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+      <text x="16" y="32" font-weight="600">analytics-svc</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">Java · pandas API</text>
+    </g>
+    <g transform="translate(660 0)">
+      <rect width="180" height="80" rx="12" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+      <text x="16" y="32" font-weight="600">inference-svc</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">Python · REST</text>
+    </g>
+    <g transform="translate(880 0)">
+      <rect width="180" height="80" rx="12" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+      <text x="16" y="32" font-weight="600">notification-svc</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">Spring · MQ</text>
+    </g>
+
+    <!-- second row -->
+    <g transform="translate(110 130)">
+      <rect width="180" height="80" rx="12" fill="rgba(0,229,255,0.18)" stroke="rgba(0,229,255,0.55)"/>
+      <text x="16" y="32" font-weight="600">audit-service</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">JUnit · Mockito</text>
+    </g>
+    <g transform="translate(330 130)">
+      <rect width="180" height="80" rx="12" fill="rgba(0,229,255,0.18)" stroke="rgba(0,229,255,0.55)"/>
+      <text x="16" y="32" font-weight="600">order-service</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">SQL tuned · 30%↑</text>
+    </g>
+    <g transform="translate(550 130)">
+      <rect width="180" height="80" rx="12" fill="rgba(0,229,255,0.18)" stroke="rgba(0,229,255,0.55)"/>
+      <text x="16" y="32" font-weight="600">report-service</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">200+ tests</text>
+    </g>
+    <g transform="translate(770 130)">
+      <rect width="180" height="80" rx="12" fill="rgba(0,229,255,0.18)" stroke="rgba(0,229,255,0.55)"/>
+      <text x="16" y="32" font-weight="600">… 22 more</text>
+      <text x="16" y="56" font-size="11" fill="rgba(255,255,255,0.6)">85% coverage</text>
+    </g>
+  </g>
+
+  <g transform="translate(1320 80)">
+    <rect width="200" height="42" rx="21" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.55)"/>
+    <text x="100" y="27" text-anchor="middle" font-family="system-ui" font-size="14" fill="#10B981">Backend · Spring · 2024</text>
+  </g>
+</svg>
