@@ -9,7 +9,13 @@
       "Bash(git add *)",
       "Bash(grep -E \"venv/|__pycache__|\\\\.env$|settings\\\\.local\\\\.json|scheduled_tasks\\\\.lock\")",
       "Bash(grep -E \"venv/|__pycache__|\\(^|/\\)\\\\.env$|settings\\\\.local\\\\.json|scheduled_tasks\\\\.lock\")",
-      "Bash(grep -E \"^\\\\.gitignore$|^backend/\\\\.gitignore$|^\\\\.github/\")"
+      "Bash(grep -E \"^\\\\.gitignore$|^backend/\\\\.gitignore$|^\\\\.github/\")",
+      "Bash(git commit -m ' *)",
+      "Bash(brew install *)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(git push *)",
+      "Bash(gh run *)"
     ],
     "additionalDirectories": [
       "/private/tmp/claude-501/-Users-dhirajdabhade-Downloads-Dhir-Portfolio/af5c54df-d35c-4795-85ef-8094a105d352/scratchpad"
